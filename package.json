@@ -1,0 +1,11 @@
+{
+  "name": "ecwid-ucashpay",
+  "version": "0.1.0",
+  "description": "U.CASH Pay payment app for Ecwid: create crypto + card checkouts and complete orders via verified webhooks. Non-custodial.",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "keywords": ["ecwid", "ucash", "u.cash", "payments", "crypto", "bitcoin"],
+  "dependencies": { "express": "^4.19.0" },
+  "engines": { "node": ">=14" },
+  "license": "MIT"
+}
