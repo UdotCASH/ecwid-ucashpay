@@ -7,7 +7,6 @@ const crypto = require('crypto');
 const express = require('express');
 
 const app = express();
-app.use(express.urlencoded({ extended: true }));
 
 const UCASH_CLOUD = process.env.UCASH_CLOUD_TOKEN;
 const UCASH_BASE = (process.env.UCASH_BASE_URL || 'https://pay.u.cash').replace(/\/+$/, '');
