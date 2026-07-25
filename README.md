@@ -6,8 +6,8 @@ A **U.CASH Pay** payment app for **Ecwid**. Shoppers pay with crypto or card at 
 
 ## What it does
 
-- `GET /pay` — Ecwid opens this at checkout; the app redirects the shopper to a hosted U.CASH Pay checkout for the order.
-- `POST /ucashpay/webhook` — receives the U.CASH Pay settlement webhook, verifies the `X-Webhook-Signature` (HMAC-SHA256, 300s window), and marks the Ecwid order **PAID** (implement the Ecwid API call in the handler).
+- `GET /pay` - Ecwid opens this at checkout; the app redirects the shopper to a hosted U.CASH Pay checkout for the order.
+- `POST /ucashpay/webhook` - receives the U.CASH Pay settlement webhook, verifies the `X-Webhook-Signature` (HMAC-SHA256, 300s window), and marks the Ecwid order **PAID** (implement the Ecwid API call in the handler).
 
 ## Run
 
@@ -31,7 +31,7 @@ Host it on a public HTTPS endpoint. Register it as an Ecwid app (Dev → My Apps
 
 ## Submit to the Ecwid App Market
 
-Listing is via the Ecwid App Market submission (partner review) — outside this repo.
+Listing is via the Ecwid App Market submission (partner review) - outside this repo.
 
 ## License
 
